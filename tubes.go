@@ -1,3 +1,6 @@
+/*
+   Komentar tambahan oleh Farisha
+*/
 package main
 
 import "fmt"
